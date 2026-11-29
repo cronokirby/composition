@@ -1,0 +1,12 @@
+package:
+  name: composition
+  dependencies:
+    - canvas
+    - effect
+    - exceptions
+    - maybe
+    - numbers
+    - prelude
+workspace:
+  packageSet:
+    registry: 82.0.1

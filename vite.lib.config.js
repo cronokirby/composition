@@ -6,7 +6,7 @@ export default defineConfig({
     outDir: 'dist/lib',
     emptyOutDir: true,
     lib: {
-      entry: resolve(import.meta.dirname, 'src/index.ts'),
+      entry: resolve(import.meta.dirname, 'output/Composition/index.js'),
       formats: ['es'],
       fileName: 'index',
     },

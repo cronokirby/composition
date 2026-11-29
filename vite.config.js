@@ -10,8 +10,7 @@ export default defineConfig({
     rolldownOptions: {
       input: {
         index: resolve(import.meta.dirname, 'site/index.html'),
-        coral: resolve(import.meta.dirname, 'site/demos/coral/index.html'),
-        blue: resolve(import.meta.dirname, 'site/demos/blue/index.html'),
+        circles: resolve(import.meta.dirname, 'site/demos/circles/index.html'),
       },
     },
   },

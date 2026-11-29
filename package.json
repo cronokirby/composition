@@ -8,22 +8,22 @@
     "dist/lib"
   ],
   "exports": {
-    ".": {
-      "types": "./dist/lib/index.d.ts",
-      "import": "./dist/lib/index.js"
-    }
+    ".": "./dist/lib/index.js"
   },
   "scripts": {
-    "dev": "vite",
-    "check": "tsc --noEmit",
-    "build": "npm run check && npm run build:lib && npm run build:site",
-    "build:lib": "vite build --config vite.lib.config.ts && tsc -p tsconfig.lib.json",
-    "build:site": "vite build",
+    "dev": "npm run check && vite",
+    "check": "spago build",
+    "build": "npm run build:lib && npm run build:site",
+    "build:lib": "npm run check && vite build --config vite.lib.config.js",
+    "build:site": "npm run check && vite build",
     "preview": "vite preview"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "typescript": "^7.0.2",
+    "purescript": "0.15.16",
+    "spago": "1.0.5",
     "vite": "^8.3.8"
+  },
+  "allowScripts": {
+    "purescript@0.15.16": true
   }
 }

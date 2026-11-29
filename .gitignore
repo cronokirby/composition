@@ -1,5 +1,7 @@
 .direnv/
+.spago/
 node_modules/
+output/
 dist/
 result
 result-*
